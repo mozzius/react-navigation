@@ -317,6 +317,7 @@ export function Drawer({
       .onEnd((event, success) => {
         'worklet';
 
+        translationX.set(startX.get() + event.translationX);
         gestureState.set(event.state);
 
         if (!success) {
